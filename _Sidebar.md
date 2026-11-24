@@ -1,6 +1,7 @@
 **Letters to Santa**
 
 - [[Home]]
+- [[Getting Started]]
 - [[The Task]]
 - [[Data]]
 - [[Workshops]]

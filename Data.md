@@ -1,60 +1,69 @@
 # Data
 
-Download the three files from the repository's **Releases** page and unzip each into a folder of
-the same name next to the repository files:
+Download the three files from the
+[release page](https://github.com/CNielsen94/santa-hackathon/releases/tag/v1.0) and unzip each into
+a folder with the same name inside the repository's folder ([[Getting Started]] shows how):
 
 | file | size | contents |
 |---|---|---|
-| `train.zip` | about 210 MB | 500 photos of genuine letters, with every answer |
-| `known_fakes.zip` | about 6 MB | 15 photos of confirmed fakes, with their text and signed name |
-| `test.zip` | about 1.2 GB | 2,924 photos without answers. Your score comes from these |
+| `train.zip` | 210 MB | 500 photos of genuine letters, and their answers |
+| `known_fakes.zip` | 6 MB | 15 photos of fake letters, and their answers |
+| `test.zip` | 1.2 GB | 2,924 photos without answers. Your result is measured on these |
 
 ```
 santa-hackathon/
-  train/images/                    500 photos
-  train/train.jsonl                answers, one letter per line
+  train/images/                    500 photos of genuine letters
+  train/train.jsonl                their answers
   train/train.csv                  the same answers as a spreadsheet
-  known_fakes/images/              15 photos
-  known_fakes/known_fakes.jsonl    their text and signed name
-  test/images/                     2,924 photos
-  test_ids.txt                     every test letter's id
+  known_fakes/images/              15 photos of fake letters
+  known_fakes/known_fakes.jsonl    their answers
+  known_fakes/known_fakes.csv      the same answers as a spreadsheet
+  test/images/                     2,924 photos without answers
+  test_ids.txt                     the id of every test photo
 ```
 
-Every photo is called `<id>_0.jpg`, for example `letter-00448b22a084_0.jpg`. The id is the file name
-without `_0.jpg`.
+Every photo is called `<id>_0.jpg`, for example `letter-00448b22a084_0.jpg`. The **id** is the file
+name without `_0.jpg`.
 
-## The answer format
+## The answer files
 
-`train.jsonl` has one letter per line, as a JSON object (shortened here):
+`train/train.jsonl` has one letter per line, as a JSON object (shortened here):
 
 ```json
 {"id": "letter-00448b22a084",
  "image": "letter-00448b22a084_0.jpg",
  "language": "en",
- "name": "Maya",
+ "name": "Jodie",
  "transcription": "Dear Santa,\nI have been very good this yaer...",
  "wishes": [{"written": "scrapbook and glitter pens", "workshop": "arts_music"},
-            {"written": "a scooter", "workshop": "outdoor"}],
- "workshops": ["arts_music", "outdoor"]}
+            {"written": "Nintendo Switch", "workshop": "electronics"}],
+ "workshops": ["arts_music", "electronics"]}
 ```
 
 | field | meaning |
 |---|---|
 | `id` | the photo's file name without `_0.jpg` |
-| `language` | the letter's language (ISO code: `en`, `da`, `ar`, ...) |
+| `image` | the photo's file name |
+| `language` | the letter's language as a two-letter code: `en`, `da`, `ar`, ... |
 | `name` | the name the letter is signed with |
-| `transcription` | the text visible on the page, line by line, **with the writer's own spelling** ("yaer" stays "yaer"). Crossed-out words are left out |
+| `transcription` | the text you can see on the page, line by line, **with the writer's own spelling** ("yaer" stays "yaer"). Crossed-out words are left out |
 | `wishes` | each wish as it is written in the letter, and its workshop |
 | `workshops` | the workshops of all the wishes together |
+| `is_fake` | only in `known_fakes.jsonl`: always `1` |
 
-`train.csv` has the same answers as columns, with the workshops separated by `;`.
+`train/train.csv` has the same answers as columns: `id`, `image`, `language`, `name`, `workshops`
+(separated by `;`), `wishes` (written as `wish=>workshop`, separated by `;`, the same way as in the
+[[Submission Format]]) and `transcription`.
 
-`known_fakes.jsonl` uses the same format, with `"is_fake": 1` and no wishes.
+`known_fakes/known_fakes.jsonl` and `.csv` have the same fields for the 15 fake letters, with
+`is_fake` set to `1` and no wishes or workshops.
 
-## Things to know
+## Good to know
 
-- Every letter in `train/` is genuine. Some test letters are not, and nobody knows how many.
+- All 500 training letters are genuine. The test set also has fake letters, and nobody knows how
+  many. The 15 known fakes show what fakes can look like, not how many there are.
 - The photos vary a lot: paper, pens, handwriting, lighting, angle, stains and folds.
-- Some letters are written for a young child by a parent; some older children write like adults.
-  Handwriting alone does not tell you who wrote a letter.
-- Children misspell. The answers keep their spelling, so a reader that "corrects" it loses points.
+- Some letters were written down for a young child by a parent, and some older children write like
+  adults. The handwriting alone doesn't tell you who wrote a letter.
+- Children misspell. The answers keep their spelling, so a reading tool that "corrects" it loses
+  points.

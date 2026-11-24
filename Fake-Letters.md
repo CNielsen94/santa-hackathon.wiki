@@ -2,39 +2,42 @@
 
 # Fake letters
 
-Not every letter in Santa's mailbag was written by a child. Some test letters are fakes, and a
-fake letter must not reach the workshops. Nobody knows how many fakes there are.
+Not every letter in Santa's mail was written by a child. Some test letters are fake, and a fake
+letter must not reach the workshops. Nobody knows how many fakes there are.
+
+To mark a letter as fake, set `is_fake` to `1` in your submission (see [[Submission Format]]).
 
 ## What the elves have
 
-- **500 letters checked by hand and known to be genuine** (`train/`).
-- **15 fakes they caught** (`known_fakes/`): the photos, the text on the page and the signed name.
-  The 15 are *not* in the test set.
+- **500 letters they checked by hand and know to be genuine** (`train/`).
+- **15 fake letters they caught** (`known_fakes/`): the photos, the text on the page and the name each
+  one is signed with. These 15 are *not* in the test set.
 
-15 examples are too few to train a classifier on, but they are enough to test one. This is how
-fraud detection usually works: lots of normal cases, a handful of confirmed frauds, and a lot of
-unknowns.
+15 examples are too few to train a model on, but enough to check how well your detector works. This
+is how fraud detection often works: many normal cases, a few confirmed frauds, and lots of unknown
+cases.
 
-## A way to think about it
+## One way to approach it
 
-1. **Learn what genuine looks like.** What do real children write about, how long are their
+1. **Learn what genuine letters look like.** What do children write about, how long are their
    letters, what do they ask for, how do they spell, how do they sign?
-2. **Score how unusual each letter is**, compared with the genuine ones.
-3. **Pick a threshold**, then check it on letters you didn't tune on: how many of the known fakes do
-   you catch, and how many genuine letters do you flag by mistake?
+2. **Give every letter a score for how different it looks** from the genuine ones.
+3. **Choose a cut-off**, and check it on letters you didn't tune on: how many of the known fakes do
+   you catch, and how many genuine letters do you mark as fake by mistake?
 
 ## The trade-off
 
 The [[Scoring|Christmas score]] punishes mistakes in both directions:
 
-- a **genuine letter flagged as fake** costs every one of its wishes: a child gets nothing;
-- a **fake that slips through** costs 2 points: the saboteurs get their way.
+- a **genuine letter marked as fake** loses all its wishes: a child gets nothing;
+- a **fake letter that is not marked as fake** costs 2 points.
 
-Flag everything and you lose every present; flag nothing and the fakes win. A `fake_score`
-between 0 and 1 in your submission also gets you a ranking score (ROC AUC) that doesn't depend on
-the threshold you choose.
+Mark everything as fake and every child loses their presents; mark nothing and every fake gets
+through. If you also give a `fake_score` from 0 (surely genuine) to 1 (surely fake), you get an
+extra score (ROC AUC) that doesn't depend on the cut-off you choose.
 
-## Look closely
+## Read them
 
-Read the 15 known fakes. Not all fakes are the same. And handwriting alone won't tell you: some
-real letters were written down by a parent, and some fakers write like children.
+Read all 15 known fakes. They are not all alike. And handwriting alone won't tell you which letters
+are fake: some genuine letters were written down by a parent, and some fakes are written in a
+child-like hand.
