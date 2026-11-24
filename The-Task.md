@@ -13,7 +13,7 @@ pipeline must:
 3. **Decide whether the letter is fake.** Not everything in Santa's mailbag comes from a child.
    See [[Fake Letters]].
 4. **Send every wish to a workshop.** List each thing the writer asks for, as written, and pick
-   the [[Workshops|workshop]] that makes it. A fake letter's wishes go nowhere.
+   the [[Workshops|workshops]] that makes it. A fake letter's wishes go nowhere.
 
 ## A pipeline, not a single model
 
