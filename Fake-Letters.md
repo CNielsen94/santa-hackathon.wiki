@@ -2,16 +2,16 @@
 
 # Fake letters
 
-Not every letter in Santa's mail was written by a child. Some test letters are fake, and a fake
+Not every letter in Santa's mail was written by a child. Some of the letters your pipeline will see are fake, and a fake
 letter must not reach the workshops. Nobody knows how many fakes there are.
 
-To mark a letter as fake, set `is_fake` to `1` in your submission (see [[Submission Format]]).
+To mark a letter as fake, set `is_fake` to `1` in the CSV your code writes (see [[Submission Format]]).
 
 ## What the elves have
 
 - **500 letters they checked by hand and know to be genuine** (`train/`).
 - **15 fake letters they caught** (`known_fakes/`): the photos, the text on the page and the name each
-  one is signed with. These 15 are *not* in the test set.
+  one is signed with. These 15 are *not* in the test photos.
 
 15 examples are too few to train a model on, but enough to check how well your detector works. This
 is how fraud detection often works: many normal cases, a few confirmed frauds, and lots of unknown

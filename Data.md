@@ -8,7 +8,7 @@ a folder with the same name inside the repository's folder ([[Getting Started]] 
 |---|---|---|
 | `train.zip` | 210 MB | 500 photos of genuine letters, and their answers |
 | `known_fakes.zip` | 6 MB | 15 photos of fake letters, and their answers |
-| `test.zip` | 1.2 GB | 2,924 photos without answers. Your result is measured on these |
+| `test.zip` | 1.2 GB | 2,924 photos without answers, to build and test with. You are not ranked on these |
 
 ```
 santa-hackathon/
@@ -60,8 +60,8 @@ name without `_0.jpg`.
 
 ## Good to know
 
-- All 500 training letters are genuine. The test set also has fake letters, and nobody knows how
-  many. The 15 known fakes show what fakes can look like, not how many there are.
+- All 500 training letters are genuine. The test photos also include fake letters, and nobody knows
+  how many. The 15 known fakes show what fakes can look like, not how many there are.
 - The photos vary a lot: paper, pens, handwriting, lighting, angle, stains and folds.
 - Some letters were written down for a young child by a parent, and some older children write like
   adults. The handwriting alone doesn't tell you who wrote a letter.

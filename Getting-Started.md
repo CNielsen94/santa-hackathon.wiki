@@ -1,7 +1,7 @@
 # Getting started
 
 Everything on this page takes about an hour. After it, you can open the data, look at the letters
-and write a file in the right format.
+and write a CSV in the right format.
 
 ## 1. Get the repository and the data
 
@@ -60,8 +60,8 @@ the known fakes.
 
 ## 5. Write a file in the right format
 
-A first submission does not need to be good. Make one with empty predictions, to see the format and
-the scripts working:
+A first pipeline does not need to be good. Make a CSV with empty predictions for the test photos, to
+see the format and the scripts working:
 
 ```python
 import pandas as pd
@@ -76,7 +76,9 @@ empty.to_csv("my_team.csv", index=False, encoding="utf-8")
 python check_submission.py my_team.csv
 ```
 
-It should print `OK: ready to submit`. The columns are explained on [[Submission Format]].
+It should print `OK: ready to submit`. The columns are explained on [[Submission Format]]. That page
+also says how you hand in your code on the final day: the CSV is what your code writes, not what you
+send.
 
 ## 6. Plan your pipeline
 
@@ -84,5 +86,5 @@ Most teams build it in parts: reading (turning the photo into text), finding the
 choosing a workshop for each wish, and deciding which letters are fake. See [[The Task]], then set
 some training letters aside to measure each part as you go ([[Scoring Yourself]]).
 
-Running a pipeline over 2,924 photos can take hours. Save results as you go (for example one line
+Running a pipeline over all 2,924 photos can take hours. Save results as you go (for example one line
 per photo to a file), so a crash or a disconnected session doesn't cost you everything.

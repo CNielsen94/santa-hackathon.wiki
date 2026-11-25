@@ -1,7 +1,8 @@
 # Scoring yourself
 
-The test photos have no answers in the repository, so you measure your pipeline on training letters
-it hasn't seen, plus the known fakes. The full step-by-step guide, with example output, is
+The released test photos have no answers in the repository, so you measure your pipeline on training letters
+it hasn't seen, plus the known fakes. On the final day the organisers do the same with the output
+of your code on 150 new letters. The full step-by-step guide, with example output, is
 [SCORING.md](https://github.com/CNielsen94/santa-hackathon/blob/main/SCORING.md). In the commands
 below, write `python3` instead of `python` on Mac and Linux.
 
@@ -20,7 +21,8 @@ you tune your fake detection until it catches all 15, they can no longer tell yo
 ## 2. Predict
 
 Run your pipeline on the photos of the 100 dev letters **and** the 15 known fakes, and write the
-results in the [[Submission Format]].
+results in the [[Submission Format]]. If your pipeline has a `run.py` or a notebook, run that on a
+folder with these photos: it is the same thing the organisers will do with the secret letters.
 
 ## 3. Check and score
 
@@ -33,8 +35,8 @@ You get a score for each part (see [[Scoring]]) and a Christmas score for your d
 
 ## Reading the numbers
 
-- In your dev set about 1 letter in 8 is fake. The test set has a different share, so fake
+- In your dev set about 1 letter in 8 is fake. The final letters have a different share, so fake
   precision and the Christmas score will be different there. Use them to compare versions of your
   own pipeline, not to predict your final score.
 - Reading, names, wish extraction, routing and "genuine letters wrongly flagged" carry over to the
-  test set much better.
+  final letters much better.

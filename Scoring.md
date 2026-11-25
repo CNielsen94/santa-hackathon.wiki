@@ -32,6 +32,7 @@ lets every fake through and misses most wishes ends up below zero.
 
 ## The final ranking
 
-On the final day the organisers score every team's test file with the same `score.py` that is in
-this repository, against the answers for the test photos. The highest Christmas score wins. See
+On the final day the organisers run every team's code on 150 new letters nobody has seen, and score
+the output with the same `score.py` that is in this repository. The highest Christmas score on those
+150 letters wins. Results are revealed at the end. See
 [[Scoring Yourself]] to measure your pipeline before that.

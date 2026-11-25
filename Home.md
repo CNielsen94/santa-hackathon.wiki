@@ -16,7 +16,7 @@ wish to the workshop that makes it.
 | [[Data]] | the downloads, the folders and the answer files |
 | [[Workshops]] | the nine workshops wishes go to |
 | [[Fake Letters]] | why not all mail is genuine, and the 15 fakes the elves caught |
-| [[Submission Format]] | the file you hand in |
+| [[Submission Format]] | what you hand in: your code, and the CSV it writes |
 | [[Scoring]] | how teams are ranked: one score per part, and the Christmas score |
 | [[Scoring Yourself]] | measuring your own pipeline during the hackathon |
 | [[FAQ]] | common questions |
@@ -28,8 +28,8 @@ wish to the workshop that makes it.
 2. Build a pipeline that turns a photo into a name, a fake/genuine decision and a list of wishes
    with their workshops.
 3. Measure it on training letters you set aside, with `score.py` ([[Scoring Yourself]]).
-4. Run it on the 2,924 test photos, check the file with `check_submission.py`, and email it to the
-   organisers before the deadline.
+4. On the final day, hand in your code. The organisers run it on 150 new letters nobody has seen
+   ([[Submission Format]]).
 
-The highest **Christmas score** wins. Anything goes: any language, library, model, service or AI
+The highest **Christmas score** on those 150 letters wins. Anything goes: any language, library, model, service or AI
 assistant.

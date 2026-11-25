@@ -2,7 +2,7 @@
 
 # The task
 
-Each test photo shows one handwritten letter on a table, taken with a phone. For every photo your
+Each photo shows one handwritten letter on a table, taken with a phone. For every photo your
 pipeline must:
 
 1. **Read the letter.** Letters come in 18 languages: English, Danish, German, French, Spanish,
@@ -33,6 +33,8 @@ improve one part at a time.
 
 - **500 genuine letters** with their answers, to build and test with.
 - **15 fake letters** the elves caught, to test your fake detection with.
-- **2,924 test photos** without answers. Your result is measured on these.
+- **2,924 test photos** without answers, to build and test with. You are not ranked on these.
+
+On the final day the organisers run your code on 150 new letters nobody has seen ([[Submission Format]]).
 
 Details on the [[Data]] page.
