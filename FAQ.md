@@ -34,5 +34,39 @@ On the final day you hand in the code of your pipeline, as a folder with `run.py
 notebook. The organisers run it on 150 new letters. The deadline and how to send it are given at the
 start. See [[Submission Format]].
 
+**Can we test the hand-in before the final day?**
+Yes, and we recommend it. During the week you can send us your code for a practice hand-in (the date is
+given at the start). We run it on dev photos, tell you whether it ran, and give you a short code review
+with a few pointers. It is not scored and does not count towards anything.
+
+**What if our code crashes on the final day?**
+We fix small things that stop it from running, such as a wrong file path or a missing package. We do
+not change your models, prompts or logic. If it still does not run, the letters it did not answer count
+as read wrong. The practice hand-in is the way to avoid this.
+
+**Do you run our code more than once?**
+No. Language models do not give exactly the same answer twice, so we run your code once and that run
+is your score.
+
+**Our code uses a paid API. Who pays?**
+We run your code with our own API key. Tell us which services it calls, and roughly how long it takes
+and what it costs for 150 letters, when you hand it in.
+
+**Can we use a model that needs a Hugging Face login?**
+No. Some models are gated: you have to log in and accept their terms before you can download them.
+Your code must download every model it uses without a login, so pick models that are openly
+downloadable.
+
+**Colab keeps disconnecting.**
+The free tier gives you a T4 GPU for a few hours and ends idle sessions. Save your work and results to
+Google Drive as you go, so a disconnect does not cost you your progress.
+
+**Can we ask you for help?**
+With the setup, yes; with the task, no. If something in the infrastructure does not work, such as
+downloading the data, opening the files, running the scripts in the repo, or the hand-in, contact us
+during the week at the address we give you at the start. If the problem affects everyone, we send the fix
+to all teams at once (for example the data as a zip). We cannot help with how to read, name, route or
+catch fakes: that part is yours.
+
 **Is there anything else in the photos?**
 Read the letters properly. Some are more interesting than others.
