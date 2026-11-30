@@ -51,7 +51,7 @@ and writes a valid file, but it is no longer what you hand in. For dev photos, t
 files to expect:
 
 ```
-python check_submission.py my_dev_predictions.csv --key train/dev.jsonl known_fakes/known_fakes.jsonl
+python check_submission.py my_dev_predictions.csv --key split/dev.jsonl
 ```
 
 It prints `OK: ready to submit`, or the first 50 problems with their line numbers. It only checks the
@@ -105,6 +105,6 @@ runs as above.
 
 ### Practise the hand-in
 
-Run your entry point on a folder of your dev photos (or the 15 known fakes), check the CSV with
+Run your entry point on a folder with copies of your dev photos, check the CSV with
 `check_submission.py --key ...` and score it with `score.py --only-submitted` (see
 [[Scoring Yourself]]). That is exactly what the organisers do with the secret letters.

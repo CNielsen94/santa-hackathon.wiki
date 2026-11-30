@@ -32,8 +32,9 @@ improve one part at a time.
 ## What you get
 
 - **500 genuine letters** with their answers, to build and test with.
-- **15 fake letters** the elves caught, to test your fake detection with.
-- **2,924 test photos** without answers, to build and test with. You are not ranked on these.
+- **2,924 test letters** with their answers, genuine and fake, to build and test with. You are not
+  ranked on these.
+- **15 more fake letters** the elves caught.
 
 On the final day the organisers run your code on 150 new letters nobody has seen ([[Submission Format]]).
 

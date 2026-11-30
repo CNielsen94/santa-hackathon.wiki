@@ -8,7 +8,7 @@ a folder with the same name inside the repository's folder ([[Getting Started]] 
 |---|---|---|
 | `train.zip` | 210 MB | 500 photos of genuine letters, and their answers |
 | `known_fakes.zip` | 6 MB | 15 photos of fake letters, and their answers |
-| `test.zip` | 1.2 GB | 2,924 photos without answers, to build and test with. You are not ranked on these |
+| `test.zip` | 1.2 GB | 2,924 photos of genuine and fake letters, and their answers. You are not ranked on these |
 
 ```
 santa-hackathon/
@@ -18,7 +18,9 @@ santa-hackathon/
   known_fakes/images/              15 photos of fake letters
   known_fakes/known_fakes.jsonl    their answers
   known_fakes/known_fakes.csv      the same answers as a spreadsheet
-  test/images/                     2,924 photos without answers
+  test/images/                     2,924 photos of genuine and fake letters
+  test/test.jsonl                  their answers
+  test/test.csv                    the same answers as a spreadsheet
   test_ids.txt                     the id of every test photo
 ```
 
@@ -49,19 +51,22 @@ name without `_0.jpg`.
 | `transcription` | the text you can see on the page, line by line, **with the writer's own spelling** ("yaer" stays "yaer"). Crossed-out words are left out |
 | `wishes` | each wish as it is written in the letter, and its workshop |
 | `workshops` | the workshops of all the wishes together |
-| `is_fake` | only in `known_fakes.jsonl`: always `1` |
+| `is_fake` | in `test.jsonl`: `1` for a fake letter, `0` for a genuine one. In `known_fakes.jsonl`: always `1`. Not in `train.jsonl`: those are all genuine |
 
 `train/train.csv` has the same answers as columns: `id`, `image`, `language`, `name`, `workshops`
 (separated by `;`), `wishes` (written as `wish=>workshop`, separated by `;`, the same way as in the
 [[Submission Format]]) and `transcription`.
 
-`known_fakes/known_fakes.jsonl` and `.csv` have the same fields for the 15 fake letters, with
-`is_fake` set to `1` and no wishes or workshops.
+`test/test.jsonl` and `.csv` have the same fields for the test letters, plus `is_fake` (in the CSV,
+the column after `language`). `known_fakes/known_fakes.jsonl` and `.csv` have them for the 15 fake
+letters. A fake letter has no wishes or workshops.
 
 ## Good to know
 
-- All 500 training letters are genuine. The test photos also include fake letters, and nobody knows
-  how many. The 15 known fakes show what fakes can look like, not how many there are.
+- All 500 training letters are genuine. About 15% of the test letters are fake. The 150 letters
+  you are ranked on may have a different share.
+- Before you build anything, split all the letters with answers into build and dev letters (see
+  [[Scoring Yourself]]).
 - The photos vary a lot: paper, pens, handwriting, lighting, angle, stains and folds.
 - Some letters were written down for a young child by a parent, and some older children write like
   adults. The handwriting alone doesn't tell you who wrote a letter.

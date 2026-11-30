@@ -36,16 +36,18 @@ The answer files end in `.jsonl` ("JSON lines"): one JSON object per line, one l
 import pandas as pd
 
 train = pd.read_json("train/train.jsonl", lines=True)
+test = pd.read_json("test/test.jsonl", lines=True)
 fakes = pd.read_json("known_fakes/known_fakes.jsonl", lines=True)
 
-print(len(train), "genuine letters,", len(fakes), "known fakes")
+print(len(train), "training letters,", len(test), "test letters,", len(fakes), "known fakes")
+print(test["is_fake"].value_counts())
 print(train.loc[0, "transcription"])
 print(train.loc[0, "wishes"])
 print(train["language"].value_counts())
 ```
 
-The same answers are in `train/train.csv` and `known_fakes/known_fakes.csv` if you prefer a
-spreadsheet.
+The same answers are in `train/train.csv`, `test/test.csv` and `known_fakes/known_fakes.csv` if you
+prefer a spreadsheet.
 
 ## 4. Look at a photo
 
@@ -56,7 +58,7 @@ Image.open("train/images/" + train.loc[0, "image"]).show()
 ```
 
 Compare the photo with its `transcription`. Look at a few letters in different languages, and at
-the known fakes.
+some fakes.
 
 ## 5. Write a file in the right format
 

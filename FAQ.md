@@ -23,11 +23,12 @@ The name the letter is signed with, as it is written. Also for fake letters.
 Choose the workshop that makes the thing itself. The [[Workshops]] page has examples and tips.
 
 **How many of the final letters are fake?**
-Nobody knows. That is part of the challenge: see [[Fake Letters]].
+We don't say. About 15% of the test letters are fake, and the final letters may have a different
+share. See [[Fake Letters]].
 
-**Can we train on the known fakes?**
-You can, but then they can no longer tell you how well your detector works. See
-[[Scoring Yourself]].
+**Can we train on the test letters and the known fakes?**
+Yes, all the letters with answers are yours to build with. Keep a dev split aside to score on, and
+don't train or tune on it. See [[Scoring Yourself]].
 
 **How do we hand in?**
 On the final day you hand in the code of your pipeline, as a folder with `run.py` or as a Colab
