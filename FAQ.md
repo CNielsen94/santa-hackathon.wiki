@@ -36,14 +36,13 @@ notebook. The organisers run it on 150 new letters. The deadline and how to send
 start. See [[Submission Format]].
 
 **Can we test the hand-in before the final day?**
-Yes, and we recommend it. During the week you can send us your code for a practice hand-in (the date is
-given at the start). We run it on dev photos, tell you whether it ran, and give you a short code review
-with a few pointers. It is not scored and does not count towards anything.
+Yes, yourselves, and we recommend it. Run your entry point on a folder with copies of your dev photos,
+from a fresh environment, then check and score the CSV the way we will. See [[Submission Format]].
 
 **What if our code crashes on the final day?**
 We fix small things that stop it from running, such as a wrong file path or a missing package. We do
 not change your models, prompts or logic. If it still does not run, the letters it did not answer count
-as read wrong. The practice hand-in is the way to avoid this.
+as read wrong. Testing the hand-in yourselves first is the way to avoid this.
 
 **Do you run our code more than once?**
 No. Language models do not give exactly the same answer twice, so we run your code once and that run
