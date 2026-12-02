@@ -27,7 +27,7 @@ letters may have a different share of fakes.
 
 ## The trade-off
 
-The [[Scoring|Christmas score]] punishes mistakes in both directions:
+The [[Christmas score|Scoring]] punishes mistakes in both directions:
 
 - a **genuine letter marked as fake** loses all its wishes: a child gets nothing;
 - a **fake letter that is not marked as fake** costs 2 points.
