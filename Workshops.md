@@ -2,8 +2,8 @@
 
 # Workshops
 
-Every wish in a genuine letter goes to exactly one of nine workshops. Use these names in your
-submission. They are also in `workshops.json`, which `check_submission.py` reads.
+Every wish in a genuine letter goes to exactly one of nine workshops. Your code must use these
+names, spelled exactly like this. They are also in `workshops.json`.
 
 | workshop | makes (from `workshops.json`) | examples |
 |---|---|---|
@@ -24,5 +24,5 @@ submission. They are also in `workshops.json`, which `check_submission.py` reads
   names the thing itself and it clearly belongs to another workshop.
 - Wishes are written in the letter's language, so "en cykel" and "un vélo" are both bikes for
   `outdoor`.
-- The 500 training letters contain more than 1,800 wishes with their workshop: plenty of examples
+- The letters contain almost 11,000 wishes with their workshop: plenty of examples
   to learn from.

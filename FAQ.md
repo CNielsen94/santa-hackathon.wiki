@@ -23,21 +23,27 @@ The name the letter is signed with, as it is written. Also for fake letters.
 Choose the workshop that makes the thing itself. The [[Workshops]] page has examples and tips.
 
 **How many of the final letters are fake?**
-We don't say. About 15% of the test letters are fake, and the final letters may have a different
+We don't say. About 14% of the letters you get are fake, and the final letters may have a different
 share. See [[Fake Letters]].
 
-**Can we train on the test letters and the known fakes?**
-Yes, all the letters with answers are yours to build with. Keep a dev split aside to score on, and
-don't train or tune on it. See [[Scoring Yourself]].
+**Can we use all the letters to train on?**
+Yes, all of them are yours to build with. Set some aside to score on, and don't train or tune on
+those. See [[Scoring]].
 
-**How do we hand in?**
-On the final day you hand in the code of your pipeline, as a folder with `run.py` or as a Colab
-notebook. The organisers run it on 150 new letters. The deadline and how to send it are given at the
-start. See [[Submission Format]].
+**Do we hand in code or answers?**
+Code. On the final day you hand in the code of your pipeline, as a folder with `run.py` or as a Colab notebook.
+The organisers run it on 150 secret letters, and it writes its answers to a file. You never send a
+file of answers yourself. The deadline and how to send the code are given at the start. See
+[[Handing In]].
+
+**Do we get a score for each part of our pipeline?**
+The ranking uses one number, the Christmas score. If time allows on the final day, we also share
+the scores for each part. You can always see them for your own dev letters with `score.py`
+([[Scoring]]).
 
 **Can we test the hand-in before the final day?**
 Yes, yourselves, and we recommend it. Run your entry point on a folder with copies of your dev photos,
-from a fresh environment, then check and score the CSV the way we will. See [[Submission Format]].
+from a fresh environment, then check and score the file it writes. See [[Handing In]].
 
 **What if our code crashes on the final day?**
 We fix small things that stop it from running, such as a wrong file path or a missing package. We do

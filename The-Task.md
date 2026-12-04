@@ -21,21 +21,15 @@ You can build this any way you like, but most teams end up with parts like these
 
 | part | from | to | ideas |
 |---|---|---|---|
-| reading | photo | text | OCR (optical character recognition) tools, vision-language models, fine-tuning a model on the training photos |
+| reading | photo | text | OCR (optical character recognition) tools, vision-language models, fine-tuning a model on the photos you have |
 | extraction | text | name and wishes | rules, language models |
 | routing | wish | workshop | classifiers, language models, text similarity |
-| fake detection | text (and photo) | fake or genuine, with a score from 0 to 1 | comparing each letter with genuine letters and flagging the ones that look different |
+| fake detection | text (and photo) | fake or genuine | a classifier trained on the fake and genuine letters you have |
 
-Each part gets its own score (see [[Scoring]]), so you can see where your pipeline loses points and
-improve one part at a time.
+When you measure your own pipeline, `score.py` shows a score for each part (see [[Scoring]]), so you
+can see where it loses points and improve one part at a time.
 
-## What you get
+## What you get, and what you hand in
 
-- **500 genuine letters** with their answers, to build and test with.
-- **2,924 test letters** with their answers, genuine and fake, to build and test with. You are not
-  ranked on these.
-- **15 more fake letters** the elves caught.
-
-On the final day the organisers run your code on 150 new letters nobody has seen ([[Submission Format]]).
-
-Details on the [[Data]] page.
+You get more than 3,400 letters with their answers to build with ([[Data]]). On the final day you
+hand in your code, and the organisers run it on 150 secret letters ([[Handing In]]).

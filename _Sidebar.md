@@ -6,7 +6,6 @@
 - [[Data]]
 - [[Workshops]]
 - [[Fake Letters]]
-- [[Submission Format]]
+- [[Handing In]]
 - [[Scoring]]
-- [[Scoring Yourself]]
 - [[FAQ]]
