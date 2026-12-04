@@ -33,9 +33,9 @@ Either way, your code must:
   The 150 secret letters have ids you have never seen;
 - write one CSV file, with one row per photo, to the file name it is given (format below);
 - download any model weights itself (for example from Hugging Face), without a login;
-- read API keys from an environment variable (in Colab: Secrets, or `os.environ`), never from the
-  code. Tell the organisers which service and which variable name; they run it with their own key;
-- finish 150 photos within 2 hours on a Colab GPU (T4, L4 or A100) or a laptop. Say which it needs;
+- run every model itself, on the GPU it is given. It may not call paid services or online model APIs
+  (OpenAI, Anthropic, Google, OpenRouter and the like), and it needs no API key;
+- finish 150 photos within 2 hours on one GPU, for example a Colab T4, L4 or A100. Say what it needs;
 - run on its own: no manual steps and no hand-corrected answers.
 
 ## The file your code writes

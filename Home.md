@@ -16,8 +16,9 @@ wish to the workshop that makes it.
 4. On the final day, hand in **your code**. The organisers run it on 150 secret letters
    ([[Handing In]]).
 
-The highest **Christmas score** on those 150 letters wins. Anything goes: any language, library,
-model, service or AI assistant.
+The highest **Christmas score** on those 150 letters wins. Your pipeline must run by
+itself on a GPU, with no paid services or online model APIs. Apart from that, anything goes:
+any language, library or open model, and any AI assistant to help you write the code.
 
 ## Pages
 

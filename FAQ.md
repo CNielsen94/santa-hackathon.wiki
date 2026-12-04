@@ -1,13 +1,13 @@
 # FAQ
 
 **What are we allowed to use?**
-Anything: any programming language, library, model, online service or AI assistant, for the
-pipeline itself and for writing your code. What counts is the output of your code on the 150 new letters. Watch the cost
-and limits of online services, and remember your code must finish 150 photos within 2 hours.
+Any programming language, library and open model, and any AI assistant to help you write your code.
+One limit: your pipeline must run by itself on a GPU, so it may not call paid services or
+online model APIs. It must finish 150 photos within 2 hours.
 
 **Do we need a GPU?**
-It helps for running or fine-tuning open models. Google Colab's free tier gives you one for a few
-hours at a time.
+Yes, in practice: your pipeline runs open models itself. Any GPU will do. Google Colab's free tier
+gives you one for a few hours at a time, and it is what the organisers' baseline uses.
 
 **The letters are in 18 languages. Do we have to handle them all?**
 Every letter counts the same, whatever its language. About half are in English, so an
@@ -54,9 +54,9 @@ as read wrong. Testing the hand-in yourselves first is the way to avoid this.
 No. Language models do not give exactly the same answer twice, so we run your code once and that run
 is your score.
 
-**Our code uses a paid API. Who pays?**
-We run your code with our own API key. Tell us which services it calls, and roughly how long it takes
-and what it costs for 150 letters, when you hand it in.
+**Can our pipeline call ChatGPT, Claude, Gemini or another online model?**
+No. Your pipeline must run every model itself on a GPU, with open models it downloads. You
+may use those assistants as much as you like to help you write the code.
 
 **Can we use a model that needs a Hugging Face login?**
 No. Some models are gated: you have to log in and accept their terms before you can download them.
