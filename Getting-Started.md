@@ -73,6 +73,10 @@ on (`dev.jsonl`) and the photos of those 300 (`dev_photos/`). [[Scoring]] explai
 Most teams build it in parts: reading (turning the photo into text), finding the name and the wishes,
 choosing a workshop for each wish, and deciding which letters are fake. See [[The Task]].
 
+If you want something that already works to start from, open
+[`baseline.ipynb`](https://github.com/CNielsen94/santa-hackathon/blob/main/baseline.ipynb) in Colab:
+a small pipeline by the organisers that scores 63.2 on the secret letters.
+
 What you hand in at the end is the code itself, so build it as something that can be run on a
 folder of photos it has never seen. [[Handing In]] says what that means.
 
