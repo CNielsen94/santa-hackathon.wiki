@@ -23,8 +23,8 @@ You can build this any way you like, but most teams end up with parts like these
 |---|---|---|---|
 | reading | photo | text | OCR (optical character recognition) tools, vision-language models, fine-tuning a model on the photos you have |
 | extraction | text | name and wishes | rules, language models |
-| routing | wish | workshop | classifiers, language models, text similarity |
 | fake detection | text (and photo) | fake or genuine | a classifier trained on the fake and genuine letters you have |
+| routing | wish | workshop | classifiers, language models, text similarity |
 
 When you measure your own pipeline, `score.py` shows a score for each part (see [[Scoring]]), so you
 can see where it loses points and improve one part at a time.
